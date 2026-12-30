@@ -1,22 +1,22 @@
 {
-  "version": "v0.22.1",
+  "version": "v0.23.0",
   "repository": "qkrwndnjs1075/nose",
   "assets": {
     "darwin-arm64": {
       "name": "nose-cli-aarch64-apple-darwin.tar.xz",
-      "sha256": "29dc7556abc8bd03d6d47d9d6bcd9be88e84344c7a020628a9d0450ac4a7a364"
+      "sha256": "84e6a6d7ec24f84dcafd21c0fd32cf89713f5ea2f943f56b7a6a34b07c851141"
     },
     "darwin-x64": {
       "name": "nose-cli-x86_64-apple-darwin.tar.xz",
-      "sha256": "8140c1bdc769f84fd1213da760160f79a5ba46a90088b8f3cffff77c4ac4f03b"
+      "sha256": "607c37cc5bb5b7d09dd23e0753e170256e28271aa7dbd177671604709dc6e328"
     },
     "linux-arm64": {
       "name": "nose-cli-aarch64-unknown-linux-gnu.tar.xz",
-      "sha256": "fc21a58b3896289fdec9114f50dd958f06438f490629bbb9d737c8b3b67cb1f4"
+      "sha256": "5d7b068b2d23c0367c752ad6fd18ce7f94afeb80aa00ded1f0ae50a328855e6e"
     },
     "linux-x64": {
       "name": "nose-cli-x86_64-unknown-linux-gnu.tar.xz",
-      "sha256": "b012aa2124b9549c921b9969920c6955325943346bbe1b4d223af7b1db1b3c8b"
+      "sha256": "86dae0d1a0c4a2440633bd418f0e8ea9e10334320f982303b6a9fce4ea9bb7fd"
     }
   }
 }
